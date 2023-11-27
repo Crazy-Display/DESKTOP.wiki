@@ -6,10 +6,14 @@ Nuestra app flutter constará de 1 campo para introducir una IP y un botón habi
 
 Una vez nos hayamos conectado seguiremos añadiendo el usuario y la contraseña que nuestro servidor tenga dentro de su base de datos.
 
-![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/987f973b-0687-4d4b-9ff0-58d41d676f70)
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/d43ee181-9d8f-4100-8791-ea6e3967e6ac)
+
+Una vez hayamos iniciado sesión sucederá el siguiente procedimiento:
 
 Mensajes que el servidor RPI ha de enviar al DESKTOP para su correcto funcionamiento.
 
 "OK" - Mensaje enviado por el RPI para que la app DESKTOP pueda verificar el usuario<br>
 "NOTOK" - Para rechazar el usuario enviado por el usuario cliente.<br>
 "Connected" - Mensaje enviado por el servidor para saber si el DESKTOP se ha conectado.<br>
+
+Una vez nuestro servidor esté conectado td
