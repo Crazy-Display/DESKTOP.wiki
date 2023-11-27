@@ -4,6 +4,9 @@ Nuestra app flutter constará de 1 campo para introducir una IP y un botón habi
 
 ![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/287a2599-063f-48b8-8fdb-1a20762d8c56)
 
+Una vez nos hayamos conectado seguiremos añadiendo el usuario y la contraseña que nuestro servidor tenga dentro de su base de datos.
+
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/987f973b-0687-4d4b-9ff0-58d41d676f70)
 
 Mensajes que el servidor RPI ha de enviar al DESKTOP para su correcto funcionamiento.
 
