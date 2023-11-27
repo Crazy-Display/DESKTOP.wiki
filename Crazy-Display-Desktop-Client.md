@@ -2,7 +2,7 @@ Hola! Bienvenidos a la wiki de la parte del desarrollo de la aplicación para De
 
 Nuestra app flutter constará de 1 campo para introducir una IP y un botón habilitados para poder conectarse.
 
-![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/1bef3ab7-82fd-49b4-a263-be91300c3524)
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/4c41802f-9c27-4d8a-9d4e-96adff5ed652)
 
 
 Mensajes que el servidor RPI ha de enviar al DESKTOP para su correcto funcionamiento.
