@@ -27,3 +27,5 @@ Una vez nuestro servidor esté conectado correctamente se nos abrirá las siguie
 5) Cuando hayamos cargado una imagen de "Upload" este botón se habilitará para poder enviar la imagen recién seleccionada.
 6) el botón "Upload" nos servirá para poder acceder a los archivos del sistema y seleccionar una imagen PNG o JPG.
 
+## Drawer en flutter
+
