@@ -33,3 +33,10 @@ Una vez nuestro servidor esté conectado correctamente se nos abrirá las siguie
 
 1) Visualizaremos los usuarios conectados dentro del servidor.
 2) Visualizaremos la galería de fotos que hayamos seleccionado anteriormente.
+
+
+## La galería funciona de manera de que cuando tu subes una imagen, la ruta de la imagen se guarda en un archivo json el cual puedes acceder siempre y cuando exista dentro de tu ordenador, en caso contrario la ruta de la imagen anteriormente existente, será borrada.
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/5494f549-a908-477e-9e20-7de32e135089)
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/8843fe8d-f4f1-416e-88f9-7bbd70777bad)
+
+
