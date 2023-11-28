@@ -29,3 +29,7 @@ Una vez nuestro servidor esté conectado correctamente se nos abrirá las siguie
 
 ## Drawer en flutter
 
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/370de463-1e00-45fe-a3f4-459c46c5777a)
+
+1) Visualizaremos los usuarios conectados dentro del servidor.
+2) Visualizaremos la galería de fotos que hayamos seleccionado anteriormente.
