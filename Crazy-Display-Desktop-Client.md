@@ -16,4 +16,14 @@ Mensajes que el servidor RPI ha de enviar al DESKTOP para su correcto funcionami
 "NOTOK" - Para rechazar el usuario enviado por el usuario cliente.<br>
 "Connected" - Mensaje enviado por el servidor para saber si el DESKTOP se ha conectado.<br>
 
-Una vez nuestro servidor esté conectado td
+Una vez nuestro servidor esté conectado correctamente se nos abrirá las siguientes funcionalidades:
+
+![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/7c7a1667-faef-4e54-96b5-3cfddc67d139)
+
+1) Drawer que explicaremos más adelante en su apartado, se activa unicamente cuando hayamos contactado con el servidor y tengamos el "OK" del inicio de sesión.
+2) El campo de texto se activará para poder enviar mensajes al servidor y los pueda imprimir por pantalla.
+3) Botón Desconectar que nos cerrará la conexión con el servidor, y una vez desconectado podremos volver a tener el botón de conectar activo.
+4) El botón "Send" será para enviar únicamente el mensaje texto que introduzcamos el el campo de "Message".
+5) Cuando hayamos cargado una imagen de "Upload" este botón se habilitará para poder enviar la imagen recién seleccionada.
+6) el botón "Upload" nos servirá para poder acceder a los archivos del sistema y seleccionar una imagen PNG o JPG.
+
