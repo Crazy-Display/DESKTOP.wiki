@@ -41,3 +41,4 @@ funciona de manera de que cuando tu subes una imagen, la ruta de la imagen se gu
 ![image](https://github.com/Crazy-Display/DESKTOP/assets/75586073/8843fe8d-f4f1-416e-88f9-7bbd70777bad)
 
 
+
